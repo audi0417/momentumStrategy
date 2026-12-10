@@ -136695,6 +136695,128 @@
         "days": 1,
         "signals": []
       }
+    },
+    "2026-12-10": {
+      "3529": {
+        "stock_name": "力旺",
+        "momentum": 31.991525423728806,
+        "days": 6,
+        "signals": []
+      },
+      "5490": {
+        "stock_name": "同亨",
+        "momentum": 32.77026598169655,
+        "days": 6,
+        "signals": []
+      },
+      "6690": {
+        "stock_name": "安碁資訊",
+        "momentum": 22.352941176470598,
+        "days": 6,
+        "signals": []
+      },
+      "3704": {
+        "stock_name": "合勤控",
+        "momentum": 7.567565505569052,
+        "days": 5,
+        "signals": []
+      },
+      "4174": {
+        "stock_name": "浩鼎",
+        "momentum": 27.247194322187205,
+        "days": 5,
+        "signals": []
+      },
+      "6245": {
+        "stock_name": "立端",
+        "momentum": 29.79684196449508,
+        "days": 5,
+        "signals": []
+      },
+      "7714": {
+        "stock_name": "創泓科技",
+        "momentum": 19.999999999999996,
+        "days": 4,
+        "signals": []
+      },
+      "3051": {
+        "stock_name": "力特",
+        "momentum": 37.24928203902884,
+        "days": 3,
+        "signals": []
+      },
+      "3685": {
+        "stock_name": "元創精密",
+        "momentum": 14.935072736246502,
+        "days": 3,
+        "signals": []
+      },
+      "6919": {
+        "stock_name": "康霈*",
+        "momentum": 16.086954310320433,
+        "days": 2,
+        "signals": []
+      },
+      "6263": {
+        "stock_name": "普萊德",
+        "momentum": 9.55631399317407,
+        "days": 2,
+        "signals": []
+      },
+      "6590": {
+        "stock_name": "普鴻",
+        "momentum": 45.294730541926874,
+        "days": 2,
+        "signals": []
+      },
+      "8234": {
+        "stock_name": "新漢",
+        "momentum": 18.1988759883412,
+        "days": 2,
+        "signals": []
+      },
+      "6782": {
+        "stock_name": "視陽",
+        "momentum": 7.313195548489659,
+        "days": 1,
+        "signals": []
+      },
+      "6957": {
+        "stock_name": "裕慶-KY",
+        "momentum": 10.229645093945727,
+        "days": 1,
+        "signals": []
+      },
+      "2254": {
+        "stock_name": "巨鎧精密-創",
+        "momentum": 8.407079646017701,
+        "days": 1,
+        "signals": []
+      },
+      "4541": {
+        "stock_name": "晟田",
+        "momentum": 9.395974700791632,
+        "days": 1,
+        "signals": []
+      },
+      "4556": {
+        "stock_name": "旭然",
+        "momentum": 18.60717974994348,
+        "days": 1,
+        "signals": []
+      },
+      "6865": {
+        "stock_name": "偉康科技",
+        "momentum": 43.5483870967742,
+        "days": 1,
+        "signals": []
+      },
+      "8272": {
+        "stock_name": "全景軟體",
+        "momentum": 21.707058106319987,
+        "days": 1,
+        "signals": []
+      }
     }
   }
 }
