@@ -137267,6 +137267,200 @@
         "days": 1,
         "signals": []
       }
+    },
+    "2026-12-15": {
+      "3529": {
+        "stock_name": "力旺",
+        "momentum": 15.254237288135597,
+        "days": 9,
+        "signals": []
+      },
+      "5490": {
+        "stock_name": "同亨",
+        "momentum": 18.131863179809947,
+        "days": 9,
+        "signals": []
+      },
+      "4174": {
+        "stock_name": "浩鼎",
+        "momentum": 41.38349252749891,
+        "days": 8,
+        "signals": []
+      },
+      "7714": {
+        "stock_name": "創泓科技",
+        "momentum": 22.67441860465116,
+        "days": 7,
+        "signals": []
+      },
+      "3685": {
+        "stock_name": "元創精密",
+        "momentum": 10.324483311094056,
+        "days": 6,
+        "signals": []
+      },
+      "6590": {
+        "stock_name": "普鴻",
+        "momentum": 45.3125,
+        "days": 5,
+        "signals": []
+      },
+      "8272": {
+        "stock_name": "全景軟體",
+        "momentum": 31.428571428571427,
+        "days": 4,
+        "signals": []
+      },
+      "1795": {
+        "stock_name": "美時",
+        "momentum": 30.516431924882625,
+        "days": 3,
+        "signals": []
+      },
+      "6472": {
+        "stock_name": "保瑞",
+        "momentum": 10.854092526690383,
+        "days": 3,
+        "signals": []
+      },
+      "6743": {
+        "stock_name": "安普新",
+        "momentum": 20.37351390343778,
+        "days": 2,
+        "signals": []
+      },
+      "7765": {
+        "stock_name": "中華資安",
+        "momentum": 25.0,
+        "days": 2,
+        "signals": []
+      },
+      "2221": {
+        "stock_name": "大甲",
+        "momentum": 11.475409836065564,
+        "days": 2,
+        "signals": []
+      },
+      "3564": {
+        "stock_name": "其陽",
+        "momentum": 45.91611387940993,
+        "days": 2,
+        "signals": []
+      },
+      "6221": {
+        "stock_name": "晉泰",
+        "momentum": 20.98272879418488,
+        "days": 2,
+        "signals": []
+      },
+      "6425": {
+        "stock_name": "易發",
+        "momentum": 7.079638947359657,
+        "days": 2,
+        "signals": []
+      },
+      "6752": {
+        "stock_name": "叡揚",
+        "momentum": 26.753503138066193,
+        "days": 2,
+        "signals": []
+      },
+      "8088": {
+        "stock_name": "品安",
+        "momentum": 8.306186233515888,
+        "days": 2,
+        "signals": []
+      },
+      "2345": {
+        "stock_name": "智邦",
+        "momentum": 9.60264900662251,
+        "days": 1,
+        "signals": []
+      },
+      "2471": {
+        "stock_name": "資通",
+        "momentum": 13.125841336884637,
+        "days": 1,
+        "signals": []
+      },
+      "6183": {
+        "stock_name": "關貿",
+        "momentum": 18.131868131868135,
+        "days": 1,
+        "signals": []
+      },
+      "6614": {
+        "stock_name": "資拓宏宇",
+        "momentum": 25.306125563018167,
+        "days": 1,
+        "signals": []
+      },
+      "6757": {
+        "stock_name": "台灣虎航",
+        "momentum": 8.070870768492554,
+        "days": 1,
+        "signals": []
+      },
+      "7750": {
+        "stock_name": "新代",
+        "momentum": 8.163265306122458,
+        "days": 1,
+        "signals": []
+      },
+      "8478": {
+        "stock_name": "東哥遊艇",
+        "momentum": 18.71227181951156,
+        "days": 1,
+        "signals": []
+      },
+      "9958": {
+        "stock_name": "世紀鋼",
+        "momentum": 9.2559027768643,
+        "days": 1,
+        "signals": []
+      },
+      "3594": {
+        "stock_name": "磐儀",
+        "momentum": 9.179926903487324,
+        "days": 1,
+        "signals": []
+      },
+      "4105": {
+        "stock_name": "東洋",
+        "momentum": 9.637042304371214,
+        "days": 1,
+        "signals": []
+      },
+      "6245": {
+        "stock_name": "立端",
+        "momentum": 8.407079646017701,
+        "days": 1,
+        "signals": []
+      },
+      "6423": {
+        "stock_name": "億而得",
+        "momentum": 43.66997953846396,
+        "days": 1,
+        "signals": []
+      },
+      "6690": {
+        "stock_name": "安碁資訊",
+        "momentum": 11.016949152542367,
+        "days": 1,
+        "signals": []
+      },
+      "6938": {
+        "stock_name": "藍新資訊",
+        "momentum": 28.72466988774425,
+        "days": 1,
+        "signals": []
+      },
+      "7767": {
+        "stock_name": "仁大資訊",
+        "momentum": 23.606559878490007,
+        "days": 1,
+        "signals": []
+      }
     }
   }
 }
