@@ -138786,6 +138786,1124 @@
           "macd"
         ]
       }
+    },
+    "2026-12-21": {
+      "8272": {
+        "stock_name": "全景軟體",
+        "momentum": 20.28985507246377,
+        "days": 8,
+        "signals": []
+      },
+      "1795": {
+        "stock_name": "美時",
+        "momentum": 26.97841726618706,
+        "days": 7,
+        "signals": []
+      },
+      "2471": {
+        "stock_name": "資通",
+        "momentum": 13.875596514169718,
+        "days": 5,
+        "signals": []
+      },
+      "6614": {
+        "stock_name": "資拓宏宇",
+        "momentum": 27.198691422187448,
+        "days": 5,
+        "signals": []
+      },
+      "7750": {
+        "stock_name": "新代",
+        "momentum": 23.018867924528298,
+        "days": 5,
+        "signals": []
+      },
+      "7767": {
+        "stock_name": "仁大資訊",
+        "momentum": 23.20954860192359,
+        "days": 5,
+        "signals": []
+      },
+      "3149": {
+        "stock_name": "正達",
+        "momentum": 8.503401470877225,
+        "days": 4,
+        "signals": []
+      },
+      "6285": {
+        "stock_name": "啟碁",
+        "momentum": 23.227383863080675,
+        "days": 4,
+        "signals": []
+      },
+      "6416": {
+        "stock_name": "瑞祺電通",
+        "momentum": 19.924812030075188,
+        "days": 4,
+        "signals": []
+      },
+      "7823": {
+        "stock_name": "奧義賽博-KY創",
+        "momentum": 10.619467159381513,
+        "days": 4,
+        "signals": []
+      },
+      "3147": {
+        "stock_name": "大綜",
+        "momentum": 28.52512155591571,
+        "days": 4,
+        "signals": []
+      },
+      "6231": {
+        "stock_name": "系微",
+        "momentum": 35.86956521739131,
+        "days": 4,
+        "signals": []
+      },
+      "6697": {
+        "stock_name": "東捷資訊",
+        "momentum": 16.35111919018637,
+        "days": 4,
+        "signals": []
+      },
+      "6874": {
+        "stock_name": "倍力",
+        "momentum": 12.945843390797362,
+        "days": 4,
+        "signals": []
+      },
+      "7717": {
+        "stock_name": "萊德光電-KY",
+        "momentum": 12.00585651537336,
+        "days": 4,
+        "signals": []
+      },
+      "1519": {
+        "stock_name": "華城",
+        "momentum": 27.085478887744596,
+        "days": 3,
+        "signals": []
+      },
+      "3661": {
+        "stock_name": "世芯-KY",
+        "momentum": 13.490099009900991,
+        "days": 3,
+        "signals": []
+      },
+      "3594": {
+        "stock_name": "磐儀",
+        "momentum": 13.901347477706683,
+        "days": 3,
+        "signals": []
+      },
+      "4743": {
+        "stock_name": "合一",
+        "momentum": 12.911082425247965,
+        "days": 3,
+        "signals": []
+      },
+      "1477": {
+        "stock_name": "聚陽",
+        "momentum": 12.149532710280365,
+        "days": 2,
+        "signals": []
+      },
+      "1597": {
+        "stock_name": "直得",
+        "momentum": 24.390243902439025,
+        "days": 2,
+        "signals": []
+      },
+      "2049": {
+        "stock_name": "上銀",
+        "momentum": 22.535211267605625,
+        "days": 2,
+        "signals": []
+      },
+      "2301": {
+        "stock_name": "光寶科",
+        "momentum": 8.762886597938135,
+        "days": 2,
+        "signals": []
+      },
+      "2305": {
+        "stock_name": "全友",
+        "momentum": 10.99830823658352,
+        "days": 2,
+        "signals": []
+      },
+      "2308": {
+        "stock_name": "台達電",
+        "momentum": 11.702127659574458,
+        "days": 2,
+        "signals": []
+      },
+      "2328": {
+        "stock_name": "廣宇",
+        "momentum": 8.290816165168602,
+        "days": 2,
+        "signals": []
+      },
+      "2345": {
+        "stock_name": "智邦",
+        "momentum": 11.17824773413898,
+        "days": 2,
+        "signals": []
+      },
+      "2374": {
+        "stock_name": "佳能",
+        "momentum": 17.38693774046012,
+        "days": 2,
+        "signals": []
+      },
+      "2395": {
+        "stock_name": "研華",
+        "momentum": 14.792899408284033,
+        "days": 2,
+        "signals": []
+      },
+      "2451": {
+        "stock_name": "創見",
+        "momentum": 19.22196796338673,
+        "days": 2,
+        "signals": []
+      },
+      "2464": {
+        "stock_name": "盟立",
+        "momentum": 27.65273311897105,
+        "days": 2,
+        "signals": []
+      },
+      "2465": {
+        "stock_name": "麗臺",
+        "momentum": 28.57142857142858,
+        "days": 2,
+        "signals": [
+          "macd"
+        ]
+      },
+      "2472": {
+        "stock_name": "立隆電",
+        "momentum": 9.960159362549792,
+        "days": 2,
+        "signals": []
+      },
+      "2492": {
+        "stock_name": "華新科",
+        "momentum": 8.674698795180724,
+        "days": 2,
+        "signals": []
+      },
+      "3017": {
+        "stock_name": "奇鋐",
+        "momentum": 7.280513918629561,
+        "days": 2,
+        "signals": [
+          "macd"
+        ]
+      },
+      "3022": {
+        "stock_name": "威強電",
+        "momentum": 16.919194497742108,
+        "days": 2,
+        "signals": []
+      },
+      "3029": {
+        "stock_name": "零壹",
+        "momentum": 7.666666666666666,
+        "days": 2,
+        "signals": []
+      },
+      "3036": {
+        "stock_name": "文曄",
+        "momentum": 16.51651651651651,
+        "days": 2,
+        "signals": []
+      },
+      "3035": {
+        "stock_name": "智原",
+        "momentum": 11.884057971014483,
+        "days": 2,
+        "signals": []
+      },
+      "3042": {
+        "stock_name": "晶技",
+        "momentum": 7.488986784140961,
+        "days": 2,
+        "signals": []
+      },
+      "3044": {
+        "stock_name": "健鼎",
+        "momentum": 7.929969104016488,
+        "days": 2,
+        "signals": []
+      },
+      "3051": {
+        "stock_name": "力特",
+        "momentum": 13.545815007398755,
+        "days": 2,
+        "signals": []
+      },
+      "3376": {
+        "stock_name": "新日興",
+        "momentum": 8.943086993495575,
+        "days": 2,
+        "signals": []
+      },
+      "3443": {
+        "stock_name": "創意",
+        "momentum": 12.949039264828732,
+        "days": 2,
+        "signals": []
+      },
+      "3406": {
+        "stock_name": "玉晶光",
+        "momentum": 8.681672025723476,
+        "days": 2,
+        "signals": []
+      },
+      "3532": {
+        "stock_name": "台勝科",
+        "momentum": 13.939393939393941,
+        "days": 2,
+        "signals": []
+      },
+      "3533": {
+        "stock_name": "嘉澤",
+        "momentum": 25.531914893617014,
+        "days": 2,
+        "signals": []
+      },
+      "3563": {
+        "stock_name": "牧德",
+        "momentum": 21.311475409836067,
+        "days": 2,
+        "signals": []
+      },
+      "3596": {
+        "stock_name": "智易",
+        "momentum": 9.027777777777768,
+        "days": 2,
+        "signals": []
+      },
+      "3653": {
+        "stock_name": "健策",
+        "momentum": 7.9601990049751326,
+        "days": 2,
+        "signals": []
+      },
+      "3706": {
+        "stock_name": "神達",
+        "momentum": 8.833338419596348,
+        "days": 2,
+        "signals": []
+      },
+      "3704": {
+        "stock_name": "合勤控",
+        "momentum": 7.060183294434319,
+        "days": 2,
+        "signals": []
+      },
+      "3715": {
+        "stock_name": "定穎投控",
+        "momentum": 8.080808080808088,
+        "days": 2,
+        "signals": []
+      },
+      "4540": {
+        "stock_name": "全球傳動",
+        "momentum": 25.948104582707888,
+        "days": 2,
+        "signals": []
+      },
+      "4576": {
+        "stock_name": "大銀微系統",
+        "momentum": 28.285077951002236,
+        "days": 2,
+        "signals": []
+      },
+      "4585": {
+        "stock_name": "達明",
+        "momentum": 18.244803695150114,
+        "days": 2,
+        "signals": []
+      },
+      "4571": {
+        "stock_name": "鈞興-KY",
+        "momentum": 18.584070796460182,
+        "days": 2,
+        "signals": []
+      },
+      "5258": {
+        "stock_name": "虹堡",
+        "momentum": 17.80538804277989,
+        "days": 2,
+        "signals": []
+      },
+      "5269": {
+        "stock_name": "祥碩",
+        "momentum": 13.08411214953271,
+        "days": 2,
+        "signals": []
+      },
+      "5388": {
+        "stock_name": "中磊",
+        "momentum": 7.083331214057065,
+        "days": 2,
+        "signals": []
+      },
+      "6166": {
+        "stock_name": "凌華",
+        "momentum": 27.0,
+        "days": 2,
+        "signals": []
+      },
+      "6206": {
+        "stock_name": "飛捷",
+        "momentum": 23.444976076555022,
+        "days": 2,
+        "signals": []
+      },
+      "6215": {
+        "stock_name": "和椿",
+        "momentum": 32.941178714527794,
+        "days": 2,
+        "signals": []
+      },
+      "6213": {
+        "stock_name": "聯茂",
+        "momentum": 9.534883720930232,
+        "days": 2,
+        "signals": []
+      },
+      "6277": {
+        "stock_name": "宏正",
+        "momentum": 19.174040434888973,
+        "days": 2,
+        "signals": []
+      },
+      "6415": {
+        "stock_name": "矽力*-KY",
+        "momentum": 10.350584307178634,
+        "days": 2,
+        "signals": []
+      },
+      "6456": {
+        "stock_name": "GIS-KY",
+        "momentum": 9.666080584371372,
+        "days": 2,
+        "signals": []
+      },
+      "6533": {
+        "stock_name": "晶心科",
+        "momentum": 17.266187050359715,
+        "days": 2,
+        "signals": []
+      },
+      "6669": {
+        "stock_name": "緯穎",
+        "momentum": 14.69534050179211,
+        "days": 2,
+        "signals": []
+      },
+      "6672": {
+        "stock_name": "騰輝電子-KY",
+        "momentum": 9.618320610687014,
+        "days": 2,
+        "signals": [
+          "macd"
+        ]
+      },
+      "6781": {
+        "stock_name": "AES-KY",
+        "momentum": 10.016694490818034,
+        "days": 2,
+        "signals": []
+      },
+      "6834": {
+        "stock_name": "天二科技",
+        "momentum": 10.444446139865459,
+        "days": 2,
+        "signals": []
+      },
+      "6933": {
+        "stock_name": "AMAX-KY",
+        "momentum": 8.05084745762712,
+        "days": 2,
+        "signals": []
+      },
+      "7765": {
+        "stock_name": "中華資安",
+        "momentum": 12.786885245901637,
+        "days": 2,
+        "signals": []
+      },
+      "8033": {
+        "stock_name": "雷虎",
+        "momentum": 10.775862068965525,
+        "days": 2,
+        "signals": []
+      },
+      "8454": {
+        "stock_name": "富邦媒",
+        "momentum": 13.065326633165819,
+        "days": 2,
+        "signals": []
+      },
+      "8926": {
+        "stock_name": "台汽電",
+        "momentum": 14.077163488216415,
+        "days": 2,
+        "signals": []
+      },
+      "6949": {
+        "stock_name": "沛爾*-創",
+        "momentum": 20.897439809945915,
+        "days": 2,
+        "signals": []
+      },
+      "7610": {
+        "stock_name": "聯友金屬-創",
+        "momentum": 12.927191679049033,
+        "days": 2,
+        "signals": []
+      },
+      "3105": {
+        "stock_name": "穩懋",
+        "momentum": 15.810276679841895,
+        "days": 2,
+        "signals": []
+      },
+      "3260": {
+        "stock_name": "威剛",
+        "momentum": 26.94610778443114,
+        "days": 2,
+        "signals": []
+      },
+      "3491": {
+        "stock_name": "昇達科",
+        "momentum": 18.840579710144922,
+        "days": 2,
+        "signals": [
+          "macd"
+        ]
+      },
+      "3689": {
+        "stock_name": "湧德",
+        "momentum": 10.907003635393409,
+        "days": 2,
+        "signals": []
+      },
+      "4510": {
+        "stock_name": "高鋒",
+        "momentum": 30.1075252435107,
+        "days": 2,
+        "signals": []
+      },
+      "4541": {
+        "stock_name": "晟田",
+        "momentum": 9.441627463713509,
+        "days": 2,
+        "signals": []
+      },
+      "5274": {
+        "stock_name": "信驊",
+        "momentum": 12.834467120181415,
+        "days": 2,
+        "signals": []
+      },
+      "5392": {
+        "stock_name": "能率",
+        "momentum": 21.487603305785118,
+        "days": 2,
+        "signals": []
+      },
+      "5490": {
+        "stock_name": "同亨",
+        "momentum": 17.44186046511629,
+        "days": 2,
+        "signals": []
+      },
+      "6121": {
+        "stock_name": "新普",
+        "momentum": 8.571428571428562,
+        "days": 2,
+        "signals": []
+      },
+      "6147": {
+        "stock_name": "頎邦",
+        "momentum": 7.63052208835342,
+        "days": 2,
+        "signals": []
+      },
+      "6173": {
+        "stock_name": "信昌電",
+        "momentum": 7.067137809187285,
+        "days": 2,
+        "signals": []
+      },
+      "6245": {
+        "stock_name": "立端",
+        "momentum": 14.28571428571428,
+        "days": 2,
+        "signals": []
+      },
+      "6290": {
+        "stock_name": "良維",
+        "momentum": 7.523510971786829,
+        "days": 2,
+        "signals": []
+      },
+      "6418": {
+        "stock_name": "詠昇",
+        "momentum": 19.313304299431145,
+        "days": 2,
+        "signals": []
+      },
+      "6643": {
+        "stock_name": "M31",
+        "momentum": 7.94165316045381,
+        "days": 2,
+        "signals": []
+      },
+      "6751": {
+        "stock_name": "智聯服務",
+        "momentum": 10.60170998989378,
+        "days": 2,
+        "signals": [
+          "macd"
+        ]
+      },
+      "6811": {
+        "stock_name": "宏碁資訊",
+        "momentum": 8.366533864541825,
+        "days": 2,
+        "signals": []
+      },
+      "6925": {
+        "stock_name": "意藍",
+        "momentum": 8.018867924528305,
+        "days": 2,
+        "signals": []
+      },
+      "6922": {
+        "stock_name": "宸曜",
+        "momentum": 13.824884792626735,
+        "days": 2,
+        "signals": []
+      },
+      "7777": {
+        "stock_name": "能率亞洲",
+        "momentum": 16.920155483003786,
+        "days": 2,
+        "signals": []
+      },
+      "8050": {
+        "stock_name": "廣積",
+        "momentum": 21.308414067063385,
+        "days": 2,
+        "signals": []
+      },
+      "8234": {
+        "stock_name": "新漢",
+        "momentum": 25.842700619554606,
+        "days": 2,
+        "signals": []
+      },
+      "8227": {
+        "stock_name": "巨有科技",
+        "momentum": 8.108108108108114,
+        "days": 2,
+        "signals": []
+      },
+      "1528": {
+        "stock_name": "恩德",
+        "momentum": 11.229937906114795,
+        "days": 1,
+        "signals": []
+      },
+      "1536": {
+        "stock_name": "和大",
+        "momentum": 18.27795568174406,
+        "days": 1,
+        "signals": []
+      },
+      "2208": {
+        "stock_name": "台船",
+        "momentum": 8.414240820606821,
+        "days": 1,
+        "signals": []
+      },
+      "2233": {
+        "stock_name": "宇隆",
+        "momentum": 25.1372139510893,
+        "days": 1,
+        "signals": []
+      },
+      "2337": {
+        "stock_name": "旺宏",
+        "momentum": 7.401038149206007,
+        "days": 1,
+        "signals": []
+      },
+      "2352": {
+        "stock_name": "佳世達",
+        "momentum": 9.236952528696207,
+        "days": 1,
+        "signals": []
+      },
+      "2351": {
+        "stock_name": "順德",
+        "momentum": 8.095238095238088,
+        "days": 1,
+        "signals": []
+      },
+      "2359": {
+        "stock_name": "所羅門",
+        "momentum": 20.08281763179958,
+        "days": 1,
+        "signals": []
+      },
+      "2365": {
+        "stock_name": "昆盈",
+        "momentum": 28.28283129924547,
+        "days": 1,
+        "signals": []
+      },
+      "2376": {
+        "stock_name": "技嘉",
+        "momentum": 13.875598086124397,
+        "days": 1,
+        "signals": []
+      },
+      "2371": {
+        "stock_name": "大同",
+        "momentum": 7.264960643816565,
+        "days": 1,
+        "signals": []
+      },
+      "2377": {
+        "stock_name": "微星",
+        "momentum": 9.871244635193133,
+        "days": 1,
+        "signals": []
+      },
+      "2379": {
+        "stock_name": "瑞昱",
+        "momentum": 7.001522070015231,
+        "days": 1,
+        "signals": [
+          "macd"
+        ]
+      },
+      "2404": {
+        "stock_name": "漢唐",
+        "momentum": 7.210401891252949,
+        "days": 1,
+        "signals": [
+          "macd"
+        ]
+      },
+      "2449": {
+        "stock_name": "京元電子",
+        "momentum": 7.547169811320753,
+        "days": 1,
+        "signals": []
+      },
+      "2467": {
+        "stock_name": "志聖",
+        "momentum": 11.728395061728403,
+        "days": 1,
+        "signals": []
+      },
+      "2548": {
+        "stock_name": "華固",
+        "momentum": 7.684528166698179,
+        "days": 1,
+        "signals": []
+      },
+      "2630": {
+        "stock_name": "亞航",
+        "momentum": 9.726970522284152,
+        "days": 1,
+        "signals": []
+      },
+      "3006": {
+        "stock_name": "晶豪科",
+        "momentum": 10.32448377581121,
+        "days": 1,
+        "signals": []
+      },
+      "3019": {
+        "stock_name": "亞光",
+        "momentum": 9.1324200913242,
+        "days": 1,
+        "signals": []
+      },
+      "3030": {
+        "stock_name": "德律",
+        "momentum": 9.768637532133685,
+        "days": 1,
+        "signals": []
+      },
+      "3048": {
+        "stock_name": "益登",
+        "momentum": 12.20850663867199,
+        "days": 1,
+        "signals": []
+      },
+      "3059": {
+        "stock_name": "華晶科",
+        "momentum": 13.075772694386867,
+        "days": 1,
+        "signals": []
+      },
+      "3090": {
+        "stock_name": "日電貿",
+        "momentum": 10.047846889952151,
+        "days": 1,
+        "signals": []
+      },
+      "3413": {
+        "stock_name": "京鼎",
+        "momentum": 7.847533632286985,
+        "days": 1,
+        "signals": []
+      },
+      "4526": {
+        "stock_name": "東台",
+        "momentum": 16.885016912380557,
+        "days": 1,
+        "signals": []
+      },
+      "4566": {
+        "stock_name": "時碩工業",
+        "momentum": 18.408741548600503,
+        "days": 1,
+        "signals": []
+      },
+      "4583": {
+        "stock_name": "台灣精銳",
+        "momentum": 13.132694938440492,
+        "days": 1,
+        "signals": []
+      },
+      "4916": {
+        "stock_name": "事欣科",
+        "momentum": 12.682926829268283,
+        "days": 1,
+        "signals": []
+      },
+      "4977": {
+        "stock_name": "眾達-KY",
+        "momentum": 9.051724137931028,
+        "days": 1,
+        "signals": []
+      },
+      "6139": {
+        "stock_name": "亞翔",
+        "momentum": 10.576923076923084,
+        "days": 1,
+        "signals": []
+      },
+      "6414": {
+        "stock_name": "樺漢",
+        "momentum": 12.151067323481124,
+        "days": 1,
+        "signals": []
+      },
+      "6426": {
+        "stock_name": "統新",
+        "momentum": 9.843400447427285,
+        "days": 1,
+        "signals": [
+          "macd"
+        ]
+      },
+      "6442": {
+        "stock_name": "光聖",
+        "momentum": 8.275862068965512,
+        "days": 1,
+        "signals": []
+      },
+      "6579": {
+        "stock_name": "研揚",
+        "momentum": 9.310344827586214,
+        "days": 1,
+        "signals": []
+      },
+      "6753": {
+        "stock_name": "龍德造船",
+        "momentum": 7.834101382488479,
+        "days": 1,
+        "signals": []
+      },
+      "6919": {
+        "stock_name": "康霈*",
+        "momentum": 8.23827613978947,
+        "days": 1,
+        "signals": []
+      },
+      "6944": {
+        "stock_name": "兆聯實業",
+        "momentum": 8.333333333333325,
+        "days": 1,
+        "signals": []
+      },
+      "7711": {
+        "stock_name": "永擎",
+        "momentum": 7.317073170731714,
+        "days": 1,
+        "signals": []
+      },
+      "8114": {
+        "stock_name": "振樺電",
+        "momentum": 16.151202749140904,
+        "days": 1,
+        "signals": []
+      },
+      "8210": {
+        "stock_name": "勤誠",
+        "momentum": 9.261576971214014,
+        "days": 1,
+        "signals": []
+      },
+      "8374": {
+        "stock_name": "羅昇",
+        "momentum": 26.79181738301606,
+        "days": 1,
+        "signals": []
+      },
+      "8996": {
+        "stock_name": "高力",
+        "momentum": 16.73819742489271,
+        "days": 1,
+        "signals": []
+      },
+      "9914": {
+        "stock_name": "美利達",
+        "momentum": 11.111111111111116,
+        "days": 1,
+        "signals": []
+      },
+      "9921": {
+        "stock_name": "巨大",
+        "momentum": 19.309471474161043,
+        "days": 1,
+        "signals": []
+      },
+      "1569": {
+        "stock_name": "濱川",
+        "momentum": 8.292680445725352,
+        "days": 1,
+        "signals": [
+          "rsi"
+        ]
+      },
+      "1591": {
+        "stock_name": "駿吉-KY",
+        "momentum": 18.973214608826193,
+        "days": 1,
+        "signals": []
+      },
+      "3088": {
+        "stock_name": "艾訊",
+        "momentum": 16.915422885572127,
+        "days": 1,
+        "signals": []
+      },
+      "3234": {
+        "stock_name": "光環",
+        "momentum": 8.225108225108224,
+        "days": 1,
+        "signals": []
+      },
+      "3324": {
+        "stock_name": "雙鴻",
+        "momentum": 9.653465346534663,
+        "days": 1,
+        "signals": []
+      },
+      "3379": {
+        "stock_name": "彬台",
+        "momentum": 10.09771464847442,
+        "days": 1,
+        "signals": []
+      },
+      "3479": {
+        "stock_name": "安勤",
+        "momentum": 10.294117647058831,
+        "days": 1,
+        "signals": []
+      },
+      "3498": {
+        "stock_name": "陽程",
+        "momentum": 8.191126279863493,
+        "days": 1,
+        "signals": []
+      },
+      "3693": {
+        "stock_name": "營邦",
+        "momentum": 8.127208480565361,
+        "days": 1,
+        "signals": []
+      },
+      "3691": {
+        "stock_name": "碩禾",
+        "momentum": 9.589041095890405,
+        "days": 1,
+        "signals": [
+          "macd"
+        ]
+      },
+      "4533": {
+        "stock_name": "協易機",
+        "momentum": 8.800000000000008,
+        "days": 1,
+        "signals": []
+      },
+      "4542": {
+        "stock_name": "科嶠",
+        "momentum": 9.810126582278489,
+        "days": 1,
+        "signals": []
+      },
+      "4561": {
+        "stock_name": "健椿",
+        "momentum": 26.73521157643879,
+        "days": 1,
+        "signals": []
+      },
+      "4577": {
+        "stock_name": "達航科技",
+        "momentum": 11.578947368421044,
+        "days": 1,
+        "signals": []
+      },
+      "4908": {
+        "stock_name": "前鼎",
+        "momentum": 7.569721115537842,
+        "days": 1,
+        "signals": []
+      },
+      "5289": {
+        "stock_name": "宜鼎",
+        "momentum": 7.725321888412018,
+        "days": 1,
+        "signals": []
+      },
+      "5340": {
+        "stock_name": "建榮",
+        "momentum": 9.062982587049229,
+        "days": 1,
+        "signals": []
+      },
+      "5425": {
+        "stock_name": "台半",
+        "momentum": 9.39044594941687,
+        "days": 1,
+        "signals": []
+      },
+      "5403": {
+        "stock_name": "中菲",
+        "momentum": 11.23347643769128,
+        "days": 1,
+        "signals": []
+      },
+      "5483": {
+        "stock_name": "中美晶",
+        "momentum": 8.646616541353392,
+        "days": 1,
+        "signals": []
+      },
+      "5536": {
+        "stock_name": "聖暉*",
+        "momentum": 9.28,
+        "days": 1,
+        "signals": []
+      },
+      "6182": {
+        "stock_name": "合晶",
+        "momentum": 7.473310864630989,
+        "days": 1,
+        "signals": []
+      },
+      "6188": {
+        "stock_name": "廣明",
+        "momentum": 12.826090273649804,
+        "days": 1,
+        "signals": []
+      },
+      "6207": {
+        "stock_name": "雷科",
+        "momentum": 7.68116384312727,
+        "days": 1,
+        "signals": []
+      },
+      "6488": {
+        "stock_name": "環球晶",
+        "momentum": 7.7393075356415375,
+        "days": 1,
+        "signals": []
+      },
+      "6561": {
+        "stock_name": "是方",
+        "momentum": 9.852941176470598,
+        "days": 1,
+        "signals": []
+      },
+      "6609": {
+        "stock_name": "瀧澤科",
+        "momentum": 17.647058823529417,
+        "days": 1,
+        "signals": [
+          "macd"
+        ]
+      },
+      "6708": {
+        "stock_name": "天擎",
+        "momentum": 14.491262108821035,
+        "days": 1,
+        "signals": [
+          "macd"
+        ]
+      },
+      "6907": {
+        "stock_name": "雅特力-KY",
+        "momentum": 22.899163603555483,
+        "days": 1,
+        "signals": []
+      },
+      "8027": {
+        "stock_name": "鈦昇",
+        "momentum": 9.178743961352653,
+        "days": 1,
+        "signals": []
+      },
+      "8042": {
+        "stock_name": "金山電",
+        "momentum": 7.500002119276261,
+        "days": 1,
+        "signals": []
+      },
+      "8043": {
+        "stock_name": "蜜望實",
+        "momentum": 16.07143384258787,
+        "days": 1,
+        "signals": []
+      },
+      "8064": {
+        "stock_name": "東捷",
+        "momentum": 11.269617257973774,
+        "days": 1,
+        "signals": []
+      },
+      "8088": {
+        "stock_name": "品安",
+        "momentum": 16.090220974800285,
+        "days": 1,
+        "signals": []
+      }
     }
   }
 }
